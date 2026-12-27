@@ -1,0 +1,85 @@
+{
+  "source_rows": 22,
+  "accepted_rows": 16,
+  "rejected_rows": 6,
+  "accepted_units": 57,
+  "total_revenue_sar": "6227.59",
+  "reject_reasons": {
+    "R017": [
+      "DUPLICATE_ORDER_LINE_ID"
+    ],
+    "R018": [
+      "DUPLICATE_ORDER_LINE_ID"
+    ],
+    "R019": [
+      "INVALID_ORDER_DATE"
+    ],
+    "R020": [
+      "INVALID_QUANTITY"
+    ],
+    "R021": [
+      "INVALID_UNIT_PRICE"
+    ],
+    "R022": [
+      "MISSING_REGION"
+    ]
+  },
+  "gold": [
+    {
+      "year_month": "2026-11",
+      "region": "Abha",
+      "sales_lines": 2,
+      "units_sold": 6,
+      "revenue_sar": "812.49"
+    },
+    {
+      "year_month": "2026-11",
+      "region": "Dammam",
+      "sales_lines": 2,
+      "units_sold": 4,
+      "revenue_sar": "1139.00"
+    },
+    {
+      "year_month": "2026-11",
+      "region": "Jeddah",
+      "sales_lines": 2,
+      "units_sold": 6,
+      "revenue_sar": "441.00"
+    },
+    {
+      "year_month": "2026-11",
+      "region": "Riyadh",
+      "sales_lines": 2,
+      "units_sold": 12,
+      "revenue_sar": "1020.00"
+    },
+    {
+      "year_month": "2026-12",
+      "region": "Abha",
+      "sales_lines": 2,
+      "units_sold": 8,
+      "revenue_sar": "343.50"
+    },
+    {
+      "year_month": "2026-12",
+      "region": "Dammam",
+      "sales_lines": 2,
+      "units_sold": 11,
+      "revenue_sar": "342.00"
+    },
+    {
+      "year_month": "2026-12",
+      "region": "Jeddah",
+      "sales_lines": 2,
+      "units_sold": 3,
+      "revenue_sar": "970.00"
+    },
+    {
+      "year_month": "2026-12",
+      "region": "Riyadh",
+      "sales_lines": 2,
+      "units_sold": 7,
+      "revenue_sar": "1159.60"
+    }
+  ]
+}
